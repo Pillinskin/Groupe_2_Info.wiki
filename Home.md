@@ -1,10 +1,10 @@
 **Synthèse N°3 du groupe 2 :**
 
 Rôles :
-Jules Fauvet : Organisateur
-Charly Menthiller : Rédacteur de l’exercice
-Cordas Lionel : Secrétaire
-Clément Allegra, Valentin El Allam & Cyril Brisson : Modérateurs
+Jules Fauvet : Organisateur<br>
+Charly Menthiller : Rédacteur de l’exercice<br>
+Cordas Lionel : Secrétaire<br>
+Clément Allegra, Valentin El Allam & Cyril Brisson : Modérateurs<br>
 
 
 
